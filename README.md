@@ -2,6 +2,8 @@
 
 🎯 **TL;DR** — A suite of dumb, honest terminal screens (agenda · spend burn · monitor wire · node vitals · all-nodes) fed by tiny producer snapshots over a stdlib-only feed service. Producer → feed file → terminal view: consoles never touch a source system, cost nothing at rest, print their data's age on their face, and say **UNMEASURED** instead of inventing a number.
 
+> Extracted from a running personal agent-infrastructure system; scrubbed, fresh history where noted. Published Dec 2026.
+
 **🖥️ The consoles · 5 screens + launcher**
 - **📅 agenda** — today + tomorrow on one screen; macOS Calendar producer, cache fallback with age printed.
 - **🔥 burn** — month-to-date spend vs a review trigger, with dated components. No total in the snapshot → `UNMEASURED`; components are never summed.
