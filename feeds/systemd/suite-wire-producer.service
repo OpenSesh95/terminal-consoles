@@ -1,0 +1,8 @@
+[Unit]
+Description=Wire snapshot producer for the feed service
+
+[Service]
+Type=oneshot
+Environment=WIRE_SRC=%h/monitor/live.json
+ExecStart=/usr/bin/python3 %h/terminal-consoles/feeds/wire_producer.py
+WorkingDirectory=%h/terminal-consoles/feeds

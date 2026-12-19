@@ -1,0 +1,16 @@
+[Unit]
+Description=Terminal consoles feed service
+After=network-online.target
+
+[Service]
+# Adjust paths to where you cloned the repo. Bind deliberately:
+# FEED_HOST defaults to 127.0.0.1 in the service code.
+Environment=FEED_HOST=127.0.0.1
+Environment=FEED_PORT=8795
+ExecStart=/usr/bin/python3 %h/terminal-consoles/feeds/feed_service.py
+WorkingDirectory=%h/terminal-consoles/feeds
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,7 @@
+{"generated_at": "2026-01-15T12:00:00Z",
+ "feeds": [
+   {"id": "news", "status": "ok", "as_of": "2026-01-15T12:00:00Z",
+    "items": [{"title": "Sample headline one"}, {"title": "Sample headline two"}]},
+   {"id": "markets", "status": "ok", "as_of": "2026-01-15T12:00:00Z",
+    "items": [{"symbol": "EXMPL", "price": 101.5, "prev_close": 100.0}]}
+ ]}

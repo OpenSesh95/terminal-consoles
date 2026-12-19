@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+# runtime state — never commit live feeds, caches or outboxes
+data/
+consoles-state/
+*-cache.txt
+*-outbox.jsonl
+feed-*.json
+/burn-data.tsv
+/wire-digest.tsv
+.env

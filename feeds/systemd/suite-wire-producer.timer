@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the wire snapshot producer every 60s
+
+[Timer]
+OnBootSec=20
+OnUnitActiveSec=60
+Unit=suite-wire-producer.service
+
+[Install]
+WantedBy=timers.target
